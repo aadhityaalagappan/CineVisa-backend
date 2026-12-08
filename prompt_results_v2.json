@@ -1,0 +1,776 @@
+{
+  "version": "V2",
+  "description": "Refined system prompts",
+  "taste_agent": {
+    "input": "I loved Kara Para Ask because of its complex characters and emotional depth. I enjoyed the intricate plot twists and how the story kept me guessing. However, I disliked the slow pacing and lack of development for side characters. I loved the emotional connection and natural acting.",
+    "output": {
+      "favorite_titles": [
+        "Kara Para Ask"
+      ],
+      "disliked_titles": [],
+      "liked_traits": [
+        "complex characters",
+        "emotional depth",
+        "intricate plot twists",
+        "kept me guessing",
+        "emotional connection",
+        "natural acting"
+      ],
+      "disliked_traits": [
+        "slow pacing",
+        "lack of development for side characters"
+      ],
+      "liked_trait_details": [
+        "The characters were richly developed and multifaceted.",
+        "The story evoked strong emotions and relatable experiences.",
+        "The plot was full of unexpected turns that maintained my interest.",
+        "The depth of the narrative kept me engaged throughout.",
+        "The connections formed were impactful and genuine.",
+        "The performances felt authentic and believable."
+      ],
+      "disliked_trait_details": [
+        "The story moved too slowly for my taste.",
+        "Side characters were not fleshed out, making them feel unimportant."
+      ],
+      "unknowns": [],
+      "needs_more_info": false,
+      "follow_up_questions": [],
+      "reasoning": "The user expressed clear likes and dislikes about the series 'Kara Para Ask,' highlighting specific traits that contributed to their enjoyment and dissatisfaction.",
+      "self_check_passed": true,
+      "self_check_notes": ""
+    }
+  },
+  "intent_agent": {
+    "input": "I want a series similar to Kara Para Ask, but with faster pacing and better side-character development. I prefer English or Spanish series. I want complex characters, emotional depth, and an engaging story.",
+    "output": {
+      "request_type": "similar_story",
+      "request_type_reason": "User is looking for a series that shares similarities with Kara Para Ask but with specific improvements.",
+      "reference_titles": [
+        "Kara Para Ask"
+      ],
+      "desired_traits": [
+        "complex characters",
+        "emotional depth",
+        "engaging story"
+      ],
+      "excluded_traits": [],
+      "must_have": [],
+      "nice_to_have": [],
+      "mood_or_tone": [],
+      "content_format": "series",
+      "preferred_languages": [
+        "English",
+        "Spanish"
+      ],
+      "excluded_languages": [],
+      "language_relation": "any",
+      "max_episodes": null,
+      "conflicts_with_taste": null,
+      "clarifying_questions": [],
+      "explanation": "",
+      "self_check_passed": true,
+      "self_check_notes": ""
+    }
+  },
+  "discovery_agent": {
+    "output": {
+      "candidate_ids": [
+        6,
+        7
+      ],
+      "candidate_titles": [
+        "Cable Girls",
+        "30 Coins"
+      ],
+      "why_selected": [
+        "The characters in 'Cable Girls' display complexity and depth, aligning well with the user's preference for rich character development.",
+        "'30 Coins' features intricate plot twists and a deeply engaging story, fitting the request for suspense and unexpected turns."
+      ],
+      "matched_traits": [
+        "complex characters",
+        "emotional depth",
+        "intricate plot twists"
+      ],
+      "caveats": [],
+      "language_check": [
+        "pass",
+        "pass"
+      ],
+      "episode_check": [
+        "pass",
+        "pass"
+      ],
+      "exclusion_check": [
+        "pass",
+        "pass"
+      ],
+      "near_miss_ids": [
+        5,
+        8,
+        9
+      ],
+      "near_miss_reasons": [
+        "Missed selection due to exclusion of side characters.",
+        "Character depth was not as strong as desired.",
+        "Plot lacked the emotional engagement sought by user."
+      ],
+      "search_reason": "The user is looking for series similar to 'Kara Para Ask' that emphasize character complexity and emotional depth.",
+      "self_check_passed": true,
+      "self_check_notes": ""
+    },
+    "candidates": [
+      {
+        "id": 6,
+        "title": "Cable Girls",
+        "country": "Spain",
+        "language": "Spanish",
+        "genres": [
+          "Historical",
+          "Romance",
+          "Melodrama"
+        ],
+        "overview": "Four women working at a telephone company in 1920s Madrid struggle with love, friendship, independence, and social expectations.",
+        "story_traits": [
+          "female friendships",
+          "forbidden romance",
+          "betrayal",
+          "emotional conflicts",
+          "social change"
+        ],
+        "episode_count": 42,
+        "content_type": null,
+        "pacing": null
+      },
+      {
+        "id": 7,
+        "title": "30 Coins",
+        "country": "Spain",
+        "language": "Spanish",
+        "genres": [
+          "Horror",
+          "Mystery",
+          "Supernatural",
+          "Thriller"
+        ],
+        "overview": "A priest living in a small Spanish village becomes involved in terrifying supernatural events connected to a mysterious religious artifact.",
+        "story_traits": [
+          "supernatural horror",
+          "religious mystery",
+          "dark atmosphere",
+          "psychological fear",
+          "conspiracy"
+        ],
+        "episode_count": 16,
+        "content_type": null,
+        "pacing": null
+      }
+    ]
+  },
+  "similarity_agent": {
+    "output": {
+      "recommendations": [
+        {
+          "movie_id": 6,
+          "rank": 1,
+          "title": "Cable Girls",
+          "score": 85,
+          "story_fit": 80,
+          "character_fit": 90,
+          "pacing_fit": null,
+          "emotional_fit": 85,
+          "constraint_fit": null,
+          "matched_liked_traits": [
+            "complex characters",
+            "emotional depth",
+            "engaging story"
+          ],
+          "conflicting_disliked_traits": [
+            "slow pacing"
+          ],
+          "caveats": [
+            "Pacing is not explicitly stated in the catalog."
+          ],
+          "confidence": "medium",
+          "explanation": "The story features complex characters and emotional conflicts among female friendships, aligning well with the user's appreciation for emotional depth and intricate plots."
+        },
+        {
+          "movie_id": 7,
+          "rank": 2,
+          "title": "30 Coins",
+          "score": 75,
+          "story_fit": 70,
+          "character_fit": 80,
+          "pacing_fit": null,
+          "emotional_fit": 70,
+          "constraint_fit": null,
+          "matched_liked_traits": [
+            "complex characters",
+            "engaging story"
+          ],
+          "conflicting_disliked_traits": [],
+          "caveats": [
+            "Pacing is not explicitly stated in the catalog."
+          ],
+          "confidence": "medium",
+          "explanation": "While it has some complex characters and a gripping story, the horror and supernatural elements may not fulfill the user's desire for emotional connection as strongly as \"Cable Girls.\""
+        }
+      ],
+      "comparison_note": "Rank 1 ('Cable Girls') offers stronger emotional depth and character complexity than rank 2 ('30 Coins'), appealing directly to the user's preferences.",
+      "self_check_passed": true,
+      "self_check_notes": ""
+    }
+  },
+  "feedback_agent": {
+    "input": "I hate sloe pacing dramas, I want a horror drama to watch.",
+    "output": {
+      "liked_traits": [],
+      "disliked_traits": [],
+      "liked_trait_details": [],
+      "disliked_trait_details": [],
+      "changed_preferences": [
+        "slow pacing: my preference for it has changed from liked to disliked."
+      ],
+      "updated_taste": {
+        "favorite_titles": [
+          "Kara Para Ask"
+        ],
+        "disliked_titles": [],
+        "liked_traits": [
+          "complex characters",
+          "emotional depth",
+          "intricate plot twists",
+          "kept me guessing",
+          "emotional connection",
+          "natural acting"
+        ],
+        "disliked_traits": [
+          "slow pacing",
+          "lack of development for side characters"
+        ],
+        "liked_trait_details": [
+          "The characters were richly developed and multifaceted.",
+          "The story evoked strong emotions and relatable experiences.",
+          "The plot was full of unexpected turns that maintained my interest.",
+          "The depth of the narrative kept me engaged throughout.",
+          "The connections formed were impactful and genuine.",
+          "The performances felt authentic and believable."
+        ],
+        "disliked_trait_details": [
+          "The story moved too slowly for my taste.",
+          "Side characters were not fleshed out, making them feel unimportant."
+        ],
+        "unknowns": [],
+        "needs_more_info": false,
+        "follow_up_questions": [],
+        "reasoning": "The user expressed a dislike for slow pacing dramas and indicated a desire to watch a horror drama.",
+        "self_check_passed": true,
+        "self_check_notes": ""
+      },
+      "current_intent": "horror drama",
+      "ambiguous_statements": [],
+      "explanation": "The feedback indicated a clear hatred for slow pacing dramas, which has been noted as a change in preference. Additionally, the user expressed an intent to watch a horror drama.",
+      "self_check_passed": true,
+      "self_check_notes": ""
+    }
+  },
+  "new_intent": {
+    "input": "I hate sloe pacing dramas, I want a horror drama to watch.",
+    "output": {
+      "request_type": "general_discovery",
+      "request_type_reason": "The user is looking for recommendations without specific constraints, focusing on horror drama.",
+      "reference_titles": [],
+      "desired_traits": [
+        "horror",
+        "drama"
+      ],
+      "excluded_traits": [
+        "slow pacing"
+      ],
+      "must_have": [],
+      "nice_to_have": [],
+      "mood_or_tone": [],
+      "content_format": "either",
+      "preferred_languages": [],
+      "excluded_languages": [],
+      "language_relation": "any",
+      "max_episodes": null,
+      "conflicts_with_taste": null,
+      "clarifying_questions": [],
+      "explanation": "",
+      "self_check_passed": true,
+      "self_check_notes": ""
+    }
+  },
+  "sensitivity_tests": [
+    {
+      "test": 1,
+      "input": "I hate slow-paced dramas.",
+      "feedback": {
+        "liked_traits": [],
+        "disliked_traits": [],
+        "liked_trait_details": [],
+        "disliked_trait_details": [],
+        "changed_preferences": [
+          "disliked_traits: ['slow pacing'] -> ['slow pacing', 'hate slow-paced dramas']"
+        ],
+        "updated_taste": {
+          "favorite_titles": [
+            "Kara Para Ask"
+          ],
+          "disliked_titles": [],
+          "liked_traits": [
+            "complex characters",
+            "emotional depth",
+            "intricate plot twists",
+            "kept me guessing",
+            "emotional connection",
+            "natural acting"
+          ],
+          "disliked_traits": [
+            "slow pacing",
+            "lack of development for side characters"
+          ],
+          "liked_trait_details": [
+            "The characters were richly developed and multifaceted.",
+            "The story evoked strong emotions and relatable experiences.",
+            "The plot was full of unexpected turns that maintained my interest.",
+            "The depth of the narrative kept me engaged throughout.",
+            "The connections formed were impactful and genuine.",
+            "The performances felt authentic and believable."
+          ],
+          "disliked_trait_details": [
+            "The story moved too slowly for my taste.",
+            "Side characters were not fleshed out, making them feel unimportant."
+          ],
+          "unknowns": [],
+          "needs_more_info": false,
+          "follow_up_questions": [],
+          "reasoning": "The user expressed clear likes and dislikes about the series 'Kara Para Ask,' highlighting specific traits that contributed to their enjoyment and dissatisfaction.",
+          "self_check_passed": true,
+          "self_check_notes": ""
+        },
+        "current_intent": null,
+        "ambiguous_statements": [],
+        "explanation": "User reinforces their dislike for slow pacing in dramas.",
+        "self_check_passed": true,
+        "self_check_notes": ""
+      },
+      "intent": {
+        "request_type": "genre_exploration",
+        "request_type_reason": "User wants to explore content without slow-paced dramas.",
+        "reference_titles": [],
+        "desired_traits": [],
+        "excluded_traits": [
+          "slow-paced",
+          "drama"
+        ],
+        "must_have": [],
+        "nice_to_have": [],
+        "mood_or_tone": [],
+        "content_format": "either",
+        "preferred_languages": [],
+        "excluded_languages": [],
+        "language_relation": "any",
+        "max_episodes": null,
+        "conflicts_with_taste": null,
+        "clarifying_questions": [],
+        "explanation": "",
+        "self_check_passed": true,
+        "self_check_notes": ""
+      }
+    },
+    {
+      "test": 2,
+      "input": "I hate sloe pacing dramas.",
+      "feedback": {
+        "liked_traits": [],
+        "disliked_traits": [],
+        "liked_trait_details": [],
+        "disliked_trait_details": [],
+        "changed_preferences": [],
+        "updated_taste": {
+          "favorite_titles": [
+            "Kara Para Ask"
+          ],
+          "disliked_titles": [],
+          "liked_traits": [
+            "complex characters",
+            "emotional depth",
+            "intricate plot twists",
+            "kept me guessing",
+            "emotional connection",
+            "natural acting"
+          ],
+          "disliked_traits": [
+            "slow pacing",
+            "lack of development for side characters"
+          ],
+          "liked_trait_details": [
+            "The characters were richly developed and multifaceted.",
+            "The story evoked strong emotions and relatable experiences.",
+            "The plot was full of unexpected turns that maintained my interest.",
+            "The depth of the narrative kept me engaged throughout.",
+            "The connections formed were impactful and genuine.",
+            "The performances felt authentic and believable."
+          ],
+          "disliked_trait_details": [
+            "The story moved too slowly for my taste.",
+            "Side characters were not fleshed out, making them feel unimportant."
+          ],
+          "unknowns": [],
+          "needs_more_info": false,
+          "follow_up_questions": [],
+          "reasoning": "The user expressed clear likes and dislikes about the series 'Kara Para Ask,' highlighting specific traits that contributed to their enjoyment and dissatisfaction.",
+          "self_check_passed": true,
+          "self_check_notes": ""
+        },
+        "current_intent": "hate sloe pacing dramas",
+        "ambiguous_statements": [],
+        "explanation": "",
+        "self_check_passed": true,
+        "self_check_notes": ""
+      },
+      "intent": {
+        "request_type": "general_discovery",
+        "request_type_reason": "User expresses a desire for content while indicating a dislike for slow-paced dramas.",
+        "reference_titles": [],
+        "desired_traits": [],
+        "excluded_traits": [
+          "slow pacing dramas"
+        ],
+        "must_have": [],
+        "nice_to_have": [],
+        "mood_or_tone": [],
+        "content_format": "either",
+        "preferred_languages": [],
+        "excluded_languages": [],
+        "language_relation": "any",
+        "max_episodes": null,
+        "conflicts_with_taste": null,
+        "clarifying_questions": [],
+        "explanation": "",
+        "self_check_passed": true,
+        "self_check_notes": ""
+      }
+    },
+    {
+      "test": 3,
+      "input": "I lose interest when a series moves too slowly.",
+      "feedback": {
+        "liked_traits": [],
+        "disliked_traits": [],
+        "liked_trait_details": [],
+        "disliked_trait_details": [],
+        "changed_preferences": [],
+        "updated_taste": {
+          "favorite_titles": [
+            "Kara Para Ask"
+          ],
+          "disliked_titles": [],
+          "liked_traits": [
+            "complex characters",
+            "emotional depth",
+            "intricate plot twists",
+            "kept me guessing",
+            "emotional connection",
+            "natural acting"
+          ],
+          "disliked_traits": [
+            "slow pacing",
+            "lack of development for side characters"
+          ],
+          "liked_trait_details": [
+            "The characters were richly developed and multifaceted.",
+            "The story evoked strong emotions and relatable experiences.",
+            "The plot was full of unexpected turns that maintained my interest.",
+            "The depth of the narrative kept me engaged throughout.",
+            "The connections formed were impactful and genuine.",
+            "The performances felt authentic and believable."
+          ],
+          "disliked_trait_details": [
+            "The story moved too slowly for my taste.",
+            "Side characters were not fleshed out, making them feel unimportant."
+          ],
+          "unknowns": [],
+          "needs_more_info": false,
+          "follow_up_questions": [],
+          "reasoning": "The user expressed clear likes and dislikes about the series 'Kara Para Ask,' highlighting specific traits that contributed to their enjoyment and dissatisfaction.",
+          "self_check_passed": true,
+          "self_check_notes": ""
+        },
+        "current_intent": null,
+        "ambiguous_statements": [],
+        "explanation": "",
+        "self_check_passed": true,
+        "self_check_notes": ""
+      },
+      "intent": {
+        "request_type": "general_discovery",
+        "request_type_reason": "The user wants recommendations based on a preference for pacing in series.",
+        "reference_titles": [],
+        "desired_traits": [],
+        "excluded_traits": [],
+        "must_have": [],
+        "nice_to_have": [],
+        "mood_or_tone": [],
+        "content_format": "series",
+        "preferred_languages": [],
+        "excluded_languages": [],
+        "language_relation": "any",
+        "max_episodes": null,
+        "conflicts_with_taste": null,
+        "clarifying_questions": [],
+        "explanation": "",
+        "self_check_passed": true,
+        "self_check_notes": ""
+      }
+    },
+    {
+      "test": 4,
+      "input": "I dislike slow pacing, but I want horror tonight.",
+      "feedback": {
+        "liked_traits": [],
+        "disliked_traits": [],
+        "liked_trait_details": [],
+        "disliked_trait_details": [],
+        "changed_preferences": [],
+        "updated_taste": {
+          "favorite_titles": [
+            "Kara Para Ask"
+          ],
+          "disliked_titles": [],
+          "liked_traits": [
+            "complex characters",
+            "emotional depth",
+            "intricate plot twists",
+            "kept me guessing",
+            "emotional connection",
+            "natural acting"
+          ],
+          "disliked_traits": [
+            "slow pacing",
+            "lack of development for side characters"
+          ],
+          "liked_trait_details": [
+            "The characters were richly developed and multifaceted.",
+            "The story evoked strong emotions and relatable experiences.",
+            "The plot was full of unexpected turns that maintained my interest.",
+            "The depth of the narrative kept me engaged throughout.",
+            "The connections formed were impactful and genuine.",
+            "The performances felt authentic and believable."
+          ],
+          "disliked_trait_details": [
+            "The story moved too slowly for my taste.",
+            "Side characters were not fleshed out, making them feel unimportant."
+          ],
+          "unknowns": [],
+          "needs_more_info": false,
+          "follow_up_questions": [],
+          "reasoning": "The user expressed clear likes and dislikes about the series 'Kara Para Ask,' highlighting specific traits that contributed to their enjoyment and dissatisfaction.",
+          "self_check_passed": true,
+          "self_check_notes": ""
+        },
+        "current_intent": "horror",
+        "ambiguous_statements": [],
+        "explanation": "",
+        "self_check_passed": true,
+        "self_check_notes": ""
+      },
+      "intent": {
+        "request_type": "genre_exploration",
+        "request_type_reason": "User wants to explore the horror genre tonight.",
+        "reference_titles": [],
+        "desired_traits": [
+          "horror"
+        ],
+        "excluded_traits": [
+          "slow pacing"
+        ],
+        "must_have": [],
+        "nice_to_have": [],
+        "mood_or_tone": [],
+        "content_format": "either",
+        "preferred_languages": [],
+        "excluded_languages": [],
+        "language_relation": "any",
+        "max_episodes": null,
+        "conflicts_with_taste": null,
+        "clarifying_questions": [],
+        "explanation": "",
+        "self_check_passed": true,
+        "self_check_notes": ""
+      }
+    },
+    {
+      "test": 5,
+      "input": "I usually dislike horror, but I want to try it tonight.",
+      "feedback": {
+        "liked_traits": [],
+        "disliked_traits": [
+          "horror"
+        ],
+        "liked_trait_details": [],
+        "disliked_trait_details": [],
+        "changed_preferences": [],
+        "updated_taste": {
+          "favorite_titles": [
+            "Kara Para Ask"
+          ],
+          "disliked_titles": [],
+          "liked_traits": [
+            "complex characters",
+            "emotional depth",
+            "intricate plot twists",
+            "kept me guessing",
+            "emotional connection",
+            "natural acting"
+          ],
+          "disliked_traits": [
+            "slow pacing",
+            "lack of development for side characters",
+            "horror"
+          ],
+          "liked_trait_details": [
+            "The characters were richly developed and multifaceted.",
+            "The story evoked strong emotions and relatable experiences.",
+            "The plot was full of unexpected turns that maintained my interest.",
+            "The depth of the narrative kept me engaged throughout.",
+            "The connections formed were impactful and genuine.",
+            "The performances felt authentic and believable."
+          ],
+          "disliked_trait_details": [
+            "The story moved too slowly for my taste.",
+            "Side characters were not fleshed out, making them feel unimportant."
+          ],
+          "unknowns": [],
+          "needs_more_info": false,
+          "follow_up_questions": [],
+          "reasoning": "The user dislikes horror but is willing to try it tonight, indicating a shift in short-term intent rather than a permanent change in preferences.",
+          "self_check_passed": true,
+          "self_check_notes": ""
+        },
+        "current_intent": "horror",
+        "ambiguous_statements": [],
+        "explanation": "The user mentioned a desire to try horror for tonight while generally disliking it, indicating a temporary interest rather than a change in long-term preferences.",
+        "self_check_passed": true,
+        "self_check_notes": ""
+      },
+      "intent": {
+        "request_type": "general_discovery",
+        "request_type_reason": "User is open to exploring horror despite usually disliking it.",
+        "reference_titles": [],
+        "desired_traits": [
+          "horror"
+        ],
+        "excluded_traits": [],
+        "must_have": [],
+        "nice_to_have": [],
+        "mood_or_tone": [],
+        "content_format": "either",
+        "preferred_languages": [],
+        "excluded_languages": [],
+        "language_relation": "any",
+        "max_episodes": null,
+        "conflicts_with_taste": "User typically dislikes horror.",
+        "clarifying_questions": [],
+        "explanation": "",
+        "self_check_passed": true,
+        "self_check_notes": ""
+      }
+    }
+  ],
+  "stability_tests": [
+    {
+      "run": 1,
+      "input": "I loved Kara Para Ask for its emotional depth and plot twists, but disliked its slow pacing.",
+      "output": {
+        "favorite_titles": [
+          "Kara Para Ask"
+        ],
+        "disliked_titles": [],
+        "liked_traits": [
+          "emotional depth",
+          "plot twists"
+        ],
+        "disliked_traits": [
+          "slow pacing"
+        ],
+        "liked_trait_details": [
+          "emotional depth",
+          "plot twists"
+        ],
+        "disliked_trait_details": [
+          "slow pacing"
+        ],
+        "unknowns": [],
+        "needs_more_info": false,
+        "follow_up_questions": [],
+        "reasoning": "The user liked 'Kara Para Ask' for its emotional depth and plot twists, but they specifically mentioned disliking the slow pacing, giving clear evidence for each trait.",
+        "self_check_passed": true,
+        "self_check_notes": ""
+      }
+    },
+    {
+      "run": 2,
+      "input": "I loved Kara Para Ask for its emotional depth and plot twists, but disliked its slow pacing.",
+      "output": {
+        "favorite_titles": [
+          "Kara Para Ask"
+        ],
+        "disliked_titles": [
+          "Kara Para Ask"
+        ],
+        "liked_traits": [
+          "emotional depth",
+          "plot twists"
+        ],
+        "disliked_traits": [
+          "slow pacing"
+        ],
+        "liked_trait_details": [
+          "emotional depth",
+          "plot twists"
+        ],
+        "disliked_trait_details": [
+          "slow pacing"
+        ],
+        "unknowns": [],
+        "needs_more_info": false,
+        "follow_up_questions": [],
+        "reasoning": "The user appreciated the emotional depth and plot twists in 'Kara Para Ask' but found its slow pacing to be off-putting.",
+        "self_check_passed": true,
+        "self_check_notes": ""
+      }
+    },
+    {
+      "run": 3,
+      "input": "I loved Kara Para Ask for its emotional depth and plot twists, but disliked its slow pacing.",
+      "output": {
+        "favorite_titles": [
+          "Kara Para Ask"
+        ],
+        "disliked_titles": [],
+        "liked_traits": [
+          "emotional depth",
+          "plot twists"
+        ],
+        "disliked_traits": [
+          "slow pacing"
+        ],
+        "liked_trait_details": [
+          "emotional depth",
+          "plot twists"
+        ],
+        "disliked_trait_details": [
+          "slow pacing"
+        ],
+        "unknowns": [],
+        "needs_more_info": false,
+        "follow_up_questions": [],
+        "reasoning": "The user appreciated the emotional aspects and surprises in 'Kara Para Ask' but found its pacing lacking, indicating specific preferences in storytelling.",
+        "self_check_passed": true,
+        "self_check_notes": ""
+      }
+    }
+  ]
+}
